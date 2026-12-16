@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-![my gif](nice.gif)
+![Rick Astley](Rick%20Astley%20GIF.gif)
 
 <!--
 **Woz06/Woz06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
